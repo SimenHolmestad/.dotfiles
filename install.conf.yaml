@@ -27,14 +27,6 @@
 
 - shell:
   -
-    command: sh ./install_scripts/setup_doom_emacs.sh
-    stdin: true
-    stdout: true
-    description: Setting up Doom Emacs
-    quiet: false
-
-- shell:
-  -
     command: sh .macos
     stdin: true
     stdout: true
