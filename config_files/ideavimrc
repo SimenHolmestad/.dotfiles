@@ -8,6 +8,7 @@ set nu
 set noerrorbells
 set scrolloff=4
 set incsearch
+set clipboard+=unnamed
 
 "" Plugins  --------------------------------
 set surround
@@ -40,6 +41,7 @@ map <leader>æ :NERDTreeClose<CR>
 
 "" Same as in emacs
 map <C-g> <Esc>
+map Y y$
 map <leader>fs <Action>(SaveAll)
 map <leader><leader> <Action>(GotoFile)
 map <leader>ff :NERDTree<CR>

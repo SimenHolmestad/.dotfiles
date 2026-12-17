@@ -1,51 +1,50 @@
 # Dotfiles
-My dotfiles for Mac. These are based on the [dotbot bootstrapper](https://github.com/anishathalye/dotbot). This readme contains information on how to setup the dotfiles as well as other processes which needs to be done.
+Dotfiles for Mac. Basert på [dotbot bootstrapper](https://github.com/anishathalye/dotbot).
 
-# Installation process
-On a new mac, start by running 
+# Oppsett
+På en ny mac, kjør først
 
 ``` sh
 xcode-select --install
 ```
 
-To get git and stuff.
+For å få git og lignende
 
-## Setting up git properly
-Setting up git with ssh is described in [this guide](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent). 
+## Github-autentisering
+Følg [denne guiden](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent).
 
-Create a new ssh key by doing:
+Lag en SSH-nøkkel lokalt med:
 
 ``` sh
 ssh-keygen -f ~/.ssh/github_rsa
 ```
 
-Then copy the key by doing:
+Kopier til clipboard ved å kjøre:
 
 ``` sh
 cat ~/.ssh/github_rsa.pub| pbcopy
 ```
 
-Finally, upload the key to: https://github.com/settings/keys
+Til slutt, last opp nøkkelen til: https://github.com/settings/keys
 
-## Cloning the repo
-After setting up git, clone the repo by doing:
+## Klon ned dette repoet
+Etter at Git er konfigurert riktig, klon dette repoet ved å kjøre
 
 ``` sh
 git clone git@github.com:SimenHolmestad/.dotfiles.git
 ```
 
-## installing the dotfiles
-To setup everything correctly, do
+## Installering av dotfiles
+For å innstallere dotfilene, kjør
 ``` sh
 sh install
 ```
 
-This might take some time.
-# More stuff to do
-Below are some configurations steps which were hard to automate.
-## Finish configuring rectangle
-Open rectangle app and import the [rectangle preferences json file](rectangle_preferences.json).
-## Setup intellij
-Make sure [ideavim](https://plugins.jetbrains.com/plugin/164-ideavim/), [ideavim-easymotion](https://plugins.jetbrains.com/plugin/13360-ideavim-easymotion) and [AceJump](https://plugins.jetbrains.com/plugin/7086-acejump) are installed.
-## Install Adobe software
-If necessary.
+Dette kan ta litt tid.
+
+# Mer ting som ikke lot seg automatisere
+## Konfigurer Rectangle
+Åpne Rectangle-appen og importer [json-filen med Rectangle-preferanser](rectangle_preferences.json).
+## Sett opp Vim-keybindings i Intellij
+Sørg for at [ideavim](https://plugins.jetbrains.com/plugin/164-ideavim/), [ideavim-easymotion](https://plugins.jetbrains.com/plugin/13360-ideavim-easymotion) og [AceJump](https://plugins.jetbrains.com/plugin/7086-acejump) er installert.
+## Installer Adobepakken
