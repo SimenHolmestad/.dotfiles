@@ -15,3 +15,8 @@ plugins=(
 source $ZSH/oh-my-zsh.sh
 
 eval "$(fnm env --use-on-cd --version-file-strategy=recursive --corepack-enabled --shell zsh)"
+
+# Maskinspesifikke ting som ikke skal i repoet
+if [[ -f ~/.zshrc.local ]]; then
+  source ~/.zshrc.local
+fi

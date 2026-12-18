@@ -42,6 +42,9 @@
     ~/.claude/statusline-command.sh:
       path: config_files/claude/statusline-command.sh
       create: true
+    ~/org:
+      path: ~/Dropbox/org
+      ignore-missing: true
 
 - shell:
   -
