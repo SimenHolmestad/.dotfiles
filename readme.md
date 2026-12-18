@@ -51,4 +51,5 @@ Dette kan ta litt tid.
 # Mer ting som ikke lot seg automatisere
 ## Sett opp Vim-keybindings i Intellij
 Sørg for at [ideavim](https://plugins.jetbrains.com/plugin/164-ideavim/), [ideavim-easymotion](https://plugins.jetbrains.com/plugin/13360-ideavim-easymotion) og [AceJump](https://plugins.jetbrains.com/plugin/7086-acejump) er installert.
-## Installer Adobepakken
+## Installer Adobe-ting
+Logg inn i Creative Cloud-appen og installer Photoshop og Lightroom Classic derfra.
