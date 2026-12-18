@@ -49,8 +49,6 @@ sh install
 Dette kan ta litt tid.
 
 # Mer ting som ikke lot seg automatisere
-## Konfigurer Rectangle
-Åpne Rectangle-appen og importer [json-filen med Rectangle-preferanser](rectangle_preferences.json).
 ## Sett opp Vim-keybindings i Intellij
 Sørg for at [ideavim](https://plugins.jetbrains.com/plugin/164-ideavim/), [ideavim-easymotion](https://plugins.jetbrains.com/plugin/13360-ideavim-easymotion) og [AceJump](https://plugins.jetbrains.com/plugin/7086-acejump) er installert.
 ## Installer Adobepakken

@@ -30,8 +30,11 @@
     quiet: false
 
 - link:
-    ~/.config/karabiner/karabiner.json:
-      path: config_files/karabiner.json
+    ~/.config/karabiner:
+      path: config_files/karabiner
+      create: true
+    ~/Library/Application Support/Rectangle/RectangleConfig.json:
+      path: rectangle_preferences.json
       create: true
     ~/.ssh/config:
       path: config_files/ssh_config
