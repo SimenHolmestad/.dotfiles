@@ -11,6 +11,12 @@
 
 - shell:
   -
+    command: sh ./install_scripts/install_oh_my_zsh.sh
+    description: Installing oh-my-zsh and zsh-autosuggestions
+    quiet: false
+
+- shell:
+  -
     command: sh ./install_scripts/install_homebrew.sh
     description: Installing homebrew
 
