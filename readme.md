@@ -16,13 +16,19 @@ Følg [denne guiden](https://docs.github.com/en/github/authenticating-to-github/
 Lag en SSH-nøkkel lokalt med:
 
 ``` sh
-ssh-keygen -f ~/.ssh/github_rsa
+ssh-keygen -t ed25519 -C "simen@holmestad.com"
 ```
 
-Kopier til clipboard ved å kjøre:
+Bruk standardplasseringen (`~/.ssh/id_ed25519`) og velg passord. Legg så nøkkelen i ssh-agenten og lagre passordet i Keychain:
 
 ``` sh
-cat ~/.ssh/github_rsa.pub| pbcopy
+ssh-add --apple-use-keychain ~/.ssh/id_ed25519
+```
+
+Kopier den offentlige nøkkelen til clipboard ved å kjøre:
+
+``` sh
+pbcopy < ~/.ssh/id_ed25519.pub
 ```
 
 Til slutt, last opp nøkkelen til: https://github.com/settings/keys

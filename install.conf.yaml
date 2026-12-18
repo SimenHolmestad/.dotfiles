@@ -33,6 +33,9 @@
     ~/.config/karabiner/karabiner.json:
       path: config_files/karabiner.json
       create: true
+    ~/.ssh/config:
+      path: config_files/ssh_config
+      create: true
 
 - shell:
   -
