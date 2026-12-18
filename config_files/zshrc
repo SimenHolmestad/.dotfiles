@@ -13,3 +13,5 @@ plugins=(
 )
 
 source $ZSH/oh-my-zsh.sh
+
+eval "$(fnm env --use-on-cd --version-file-strategy=recursive --corepack-enabled --shell zsh)"

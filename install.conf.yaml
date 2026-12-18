@@ -6,6 +6,7 @@
 
 - link:
     ~/.zshrc: config_files/zshrc
+    ~/.zprofile: config_files/zprofile
     ~/.gitconfig: config_files/gitconfig
     ~/.ideavimrc: config_files/ideavimrc
 
