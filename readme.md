@@ -35,7 +35,7 @@ git clone git@github.com:SimenHolmestad/.dotfiles.git
 ```
 
 ## Installering av dotfiles
-For å innstallere dotfilene, kjør
+For å installere dotfilene, kjør fra `.dotfiles`-mappen:
 ``` sh
 sh install
 ```

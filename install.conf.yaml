@@ -23,7 +23,14 @@
     quiet: false
 
 - link:
-    ~/.config/karabiner/karabiner.json: config_files/karabiner.json
+    ~/.config/karabiner/karabiner.json:
+      path: config_files/karabiner.json
+      create: true
+
+- shell:
+  -
+    command: sh ./install_scripts/install_neovim_config.sh
+    description: Installing Neovim configuration
 
 - shell:
   -
