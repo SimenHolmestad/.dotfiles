@@ -36,6 +36,12 @@
     ~/.ssh/config:
       path: config_files/ssh_config
       create: true
+    ~/.claude/settings.json:
+      path: config_files/claude/settings.json
+      create: true
+    ~/.claude/statusline-command.sh:
+      path: config_files/claude/statusline-command.sh
+      create: true
 
 - shell:
   -
