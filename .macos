@@ -43,6 +43,13 @@ defaults write NSGlobalDomain KeyRepeat -int 2
 defaults write NSGlobalDomain InitialKeyRepeat -int 15
 
 ###############################################################################
+# Styreflate                                                                  #
+###############################################################################
+
+# Pekerhastighet (0–3, standard er 1)
+defaults write NSGlobalDomain com.apple.trackpad.scaling -float 2
+
+###############################################################################
 # Dock                                                                        #
 ###############################################################################
 
